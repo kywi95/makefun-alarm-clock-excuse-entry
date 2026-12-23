@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = "I rang, but you looked so peaceful I hit snooze on myself."
+ENTRY = "I rang at six, saw your face, and quietly rescheduled us both."
 
 def main():
     out = Path("output")
